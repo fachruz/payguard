@@ -1,0 +1,12 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+solc_version = "0.8.24"
+
+# PayGuard — zero external dependencies by design (see README.md).
+# The test suite declares the Foundry cheatcode interface inline instead of
+# importing forge-std.
+
+evm_version = "shanghai"
